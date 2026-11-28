@@ -90,6 +90,9 @@ main{flex:1;position:relative;z-index:1}.home-page{text-align:center;display:fle
 /* Cover: single portrait page on the right (right-hand page, book convention) */
 .reader-cover-single{display:flex;width:100%;height:100%;justify-content:flex-end}
 .reader-cover-img{width:50%;height:100%;object-fit:fill;display:block}
+/* Text-layout: illustration left, justified text right */
+.reader-text-panel{flex:0 0 50%;height:100%;display:flex;align-items:center;justify-content:center;padding:8% 10%;background:#fdfaf2;box-sizing:border-box}
+.reader-page-text{font-family:var(--serif);font-size:clamp(13px,1.8vw,22px);line-height:1.75;color:var(--cocoa);text-align:justify;hyphens:auto;-webkit-hyphens:auto;word-break:break-word;margin:0}
 /* Outgoing half-page animation elements */
 .reader-anim-half{flex:0 0 50%;overflow:hidden;height:100%}
 .reader-anim-half .reader-page-img{width:100%;height:100%;object-fit:fill;display:block}

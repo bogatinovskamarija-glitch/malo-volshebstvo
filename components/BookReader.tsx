@@ -100,6 +100,13 @@ export function BookReader({ book }: Props) {
 
   // ── Render helpers ────────────────────────────────────────
 
+  // Returns the text for a given page number (1-indexed), when the book has pages[] text
+  const hasText = !!(book.pages && book.pages.length > 0);
+  function pageText(n: number): string | null {
+    if (!book.pages) return null;
+    return book.pages[n - 1] ?? null;
+  }
+
   function spreadContent(lp: number, cover: boolean) {
     if (isSpread) return (
       <div className="reader-full-spread">
@@ -112,6 +119,18 @@ export function BookReader({ book }: Props) {
       </div>
     );
     const rp = lp + 1;
+    // Text-layout: illustration left + justified text right
+    if (hasText) {
+      const text = pageText(lp);
+      return (
+        <div className="reader-spread-pages">
+          <img src={pageUrl(lp)} alt={`Страница ${lp}`} className="reader-page-img" draggable={false} />
+          <div className="reader-text-panel">
+            <p className="reader-page-text">{text}</p>
+          </div>
+        </div>
+      );
+    }
     return (
       <div className="reader-spread-pages">
         <img src={pageUrl(lp)} alt={`Страница ${lp}`} className="reader-page-img" draggable={false} />

@@ -12,6 +12,7 @@
   pdfPath: string;
   pageCount: number;
   spread?: boolean;
+  pages?: string[];   // per-page story text; when present, reader renders text panel instead of right-side image
   goal: string;
   teaches: string[];
   shelf: string;
