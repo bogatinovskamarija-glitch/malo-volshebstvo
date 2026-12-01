@@ -123,9 +123,9 @@ main{flex:1;position:relative;z-index:1}.home-page{text-align:center;display:fle
 .wstar-1{width:2px;height:2px;box-shadow:0 0 6px 3px rgba(240,210,130,.55);animation-name:wt1;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
 .wstar-2{width:3.5px;height:3.5px;box-shadow:0 0 10px 4px rgba(240,210,130,.45);animation-name:wt2;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
 .wstar-3{width:5px;height:5px;box-shadow:0 0 16px 7px rgba(240,210,130,.4);animation-name:wt3;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
-@keyframes wt1{0%,100%{opacity:0;transform:scale(1)}50%{opacity:.55;transform:scale(1.3)}}
-@keyframes wt2{0%,100%{opacity:0;transform:scale(1)}40%{opacity:.75;transform:scale(1.5)}70%{opacity:.4}}
-@keyframes wt3{0%,100%{opacity:0;transform:scale(1)}30%{opacity:.95;transform:scale(1.7)}65%{opacity:.55}}
+@keyframes wt1{0%,100%{opacity:0;transform:scale(1)}50%{opacity:.25;transform:scale(1.3)}}
+@keyframes wt2{0%,100%{opacity:0;transform:scale(1)}40%{opacity:.35;transform:scale(1.5)}70%{opacity:.18}}
+@keyframes wt3{0%,100%{opacity:0;transform:scale(1)}30%{opacity:.42;transform:scale(1.7)}65%{opacity:.22}}
 
 /* ── Book-open animation overlay ─────────────────────────── */
 .book-open-anim{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(18,10,2,.28);backdrop-filter:blur(22px) brightness(.6);-webkit-backdrop-filter:blur(22px) brightness(.6);cursor:pointer;animation:boa-in .55s ease both}

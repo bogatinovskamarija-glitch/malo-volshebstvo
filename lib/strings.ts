@@ -80,7 +80,7 @@ export const strings = {
       eyebrow: "A SMALL WISH",
       h1: ["To grow up with stories.", "To keep the language alive."],
       p1: "I'm Maria. Born and raised in Macedonia — a small country with a big heart, rich in stories, songs, and a quiet kind of magic passed gently between generations. Though I've spent most of my adult life in the United States, Macedonia has never really left me.",
-      p2: "I'm not a writer. But I have a wide imagination and an even wider love for children. This little library was born from a simple wish: that children growing up far from Macedonia — and those still there — might fall in love with our language through stories, wonder, and just a little magic.",
+      p2: "I'm not a writer. But I have a wide imagination and an even bigger love for children. This little library was born from a simple wish: that children growing up far from Macedonia — and those still there — might fall in love with our language through stories, wonder, and just a little magic.",
       p3: "Every book here is free. The library will grow slowly, with care and love, one story at a time.",
       signOff: "With love,",
       signature: "Maria",
