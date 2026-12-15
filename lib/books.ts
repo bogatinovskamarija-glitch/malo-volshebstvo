@@ -2251,6 +2251,25 @@ export const books: Book[] = [
     shelf: "Чувства и пријатели",
     tags: ["Авантура", "Добрина", "Чувства"],
   },
+  {
+    id: "josif-i-volshebnata-bozhikjna-trka",
+    title: "Јосиф и волшебната Божиќна трка",
+    titleShort: ["Јосиф и", "волшебната Божиќна трка"],
+    ageGroup: "6-10",
+    agesLabel: "6–10 години",
+    agesLabelEn: "Ages 6–10",
+    detail: "Волшебна трка во Божиќен дух",
+    detailEn: "A magical race in the Christmas spirit",
+    color: "blue",
+    art: "friends",
+    pdfPath: "",
+    pageCount: 19,
+    spread: true,
+    goal: "Да ја поттикне детската маштовитост и возбудата на авантурата",
+    teaches: ["Авантура", "Пријателство", "Соработка"],
+    shelf: "Чувства и пријатели",
+    tags: ["Авантура", "Добрина", "Чувства"],
+  },
 ];
 
 export const RECENT_COUNT = 12;
